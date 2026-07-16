@@ -1,5 +1,5 @@
-# Retail Price Studio
+# Markup and Sales Tax Calculator
 
-A markup and sales-tax calculator with both the original C++ console program and a live pricing interface. Adjust cost, markup, and tax to see the customer total and its component breakdown immediately.
+This program calculates an item's listed price from its original cost and markup percentage, then adds sales tax to find the final customer price.
 
-Open `index.html` for the interactive model. Build the C++ program with the top-level CMake project.
+Open `index.html` to adjust the three values with sliders and see the price breakdown. The command-line version can be built with CMake.
